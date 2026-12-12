@@ -17,14 +17,14 @@
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
 <meta name="format-detection" content="telephone=no,address=no,email=no,date=no,url=no">
-<title>Wrong Way: Don't be mad</title>
+<title>hupsy.app: Don't be mad</title>
 <!-- PWA -->
 <link rel="manifest" href="/manifest.json">
 <meta name="theme-color" content="#3b82f6">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Wrong Way">
+<meta name="apple-mobile-web-app-title" content="hupsy.app">
 <link rel="apple-touch-icon" href="/icon-192.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
 <style>
@@ -7176,7 +7176,7 @@ function App(){
             <BrickWallIcon size={44} light/>
           </div>
           <div style={{textAlign:'center'}}>
-            <div style={{fontSize:26,fontWeight:900,letterSpacing:-1,color:'var(--text)'}}>Wrong Way</div>
+            <div style={{fontSize:26,fontWeight:900,letterSpacing:-1,color:'var(--text)'}}>hupsy.app</div>
             <div style={{fontSize:10,fontWeight:800,color:'var(--subtle)',marginTop:6,letterSpacing:2.5,textTransform:'uppercase'}}>Don't be mad</div>
           </div>
           <div style={{display:'flex',gap:8,marginTop:8}}>
@@ -7372,6 +7372,10 @@ function App(){
           userSelect:'none'}}>
           {selectedMap==='duel'?'// 1v1 ARENA MODE //':'// THE ULTIMATE RACE //'}
         </div>
+        <a data-e2e="appstore" href="https://apps.apple.com/app/id6828859992" target="_blank" rel="noopener noreferrer"
+          style={{marginTop:12,display:'inline-flex',alignItems:'center',justifyContent:'center',padding:'9px 18px',borderRadius:12,
+            background:darkMode?'#f1f5f9':'#111827',color:darkMode?'#0f172a':'#fff',fontSize:12,fontWeight:800,letterSpacing:0.3,textDecoration:'none',
+            boxShadow:'0 3px 10px rgba(17,24,39,0.25)'}}>{t('appStoreLink')}</a>
         {globalStats.online>0&&adminCfg.features.showPresence&&(
           <div style={{marginTop:10,display:'inline-flex',alignItems:'center',gap:10,padding:'5px 14px',
             borderRadius:20,background:'var(--card)',border:'1.5px solid var(--border)'}}>
