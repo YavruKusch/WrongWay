@@ -26,8 +26,6 @@ h1{font-size:52px;font-weight:200;letter-spacing:-.018em;line-height:1.1;margin:
 .cap{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--mut);text-align:center;margin-bottom:12px}
 .stores{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:flex-start}
 .stores a{display:block;line-height:0}.stores img{height:42px;width:auto;display:block}
-.and{height:42px;border:.5px solid var(--hl);border-radius:8px;padding:0 14px;display:flex;flex-direction:column;justify-content:center}
-.and small{font-size:9px;letter-spacing:.16em;color:var(--mut)}.and span{font-size:13px;font-weight:500}
 .btn{display:block;text-align:center;text-decoration:none;background:var(--btn);color:var(--btnfg);font-weight:600;font-size:16px;padding:16px;border-radius:16px;box-shadow:var(--sh),inset 0 1px 0 var(--shine)}
 footer{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 16px;font-size:12px}
 footer a{color:var(--mut);text-decoration:none}
@@ -42,7 +40,7 @@ footer a{color:var(--mut);text-decoration:none}
       <div class="cap" id="t-app"></div>
       <div class="stores">
         <a href="https://apps.apple.com/app/id6828859992" data-e2e="w-appstore"><img id="badge" alt="App Store" height="42"></a>
-        <div class="and"><small>ANDROID</small><span id="t-soon"></span></div>
+        <a href="https://play.google.com/store/apps/details?id=app.hupsy.wallrace" data-e2e="w-googleplay"><img id="gbadge" alt="Google Play" height="42"></a>
       </div>
     </div>
     <div>
@@ -54,15 +52,15 @@ footer a{color:var(--mut);text-decoration:none}
 </div>
 <script>
 var T={
-de:{more:'Weitere Spiele ›',app:'Als App',web:'Oder im Browser',play:'Jetzt spielen · play.hupsy.app',soon:'bald bei Google Play',priv:'Datenschutz',terms:'AGB',legal:'Impressum',badge:'appstore.svg'},
-en:{more:'More games ›',app:'Get the app',web:'Or in your browser',play:'Play now · play.hupsy.app',soon:'coming to Google Play',priv:'Privacy',terms:'Terms',legal:'Legal notice',badge:'appstore-en.svg'},
-tr:{more:'Diğer oyunlar ›',app:'Uygulama olarak',web:'Ya da tarayıcıda',play:'Hemen oyna · play.hupsy.app',soon:'yakında Google Play\'de',priv:'Gizlilik',terms:'Koşullar',legal:'Künye',badge:'appstore-tr.svg'},
-fr:{more:'Autres jeux ›',app:'En application',web:'Ou dans le navigateur',play:'Jouer · play.hupsy.app',soon:'bientôt sur Google Play',priv:'Confidentialité',terms:'CGU',legal:'Mentions légales',badge:'appstore-fr.svg'}};
+de:{more:'Weitere Spiele ›',app:'Als App',web:'Oder im Browser',play:'Jetzt spielen · play.hupsy.app',priv:'Datenschutz',terms:'AGB',legal:'Impressum',badge:'appstore.svg',gbadge:'googleplay.png'},
+en:{more:'More games ›',app:'Get the app',web:'Or in your browser',play:'Play now · play.hupsy.app',priv:'Privacy',terms:'Terms',legal:'Legal notice',badge:'appstore-en.svg',gbadge:'googleplay-en.png'},
+tr:{more:'Diğer oyunlar ›',app:'Uygulama olarak',web:'Ya da tarayıcıda',play:'Hemen oyna · play.hupsy.app',priv:'Gizlilik',terms:'Koşullar',legal:'Künye',badge:'appstore-tr.svg',gbadge:'googleplay-tr.png'},
+fr:{more:'Autres jeux ›',app:'En application',web:'Ou dans le navigateur',play:'Jouer · play.hupsy.app',priv:'Confidentialité',terms:'CGU',legal:'Mentions légales',badge:'appstore-fr.svg',gbadge:'googleplay-fr.png'}};
 var l=(navigator.language||'en').slice(0,2).toLowerCase();if(!T[l])l='en';
 var s=T[l];document.documentElement.lang=l;
 function set(id,v){document.getElementById(id).textContent=v}
-set('t-more',s.more);set('t-app',s.app);set('t-web',s.web);set('t-play',s.play);set('t-soon',s.soon);set('t-priv',s.priv);set('t-terms',s.terms);set('t-legal',s.legal);
-document.getElementById('badge').src=s.badge;
+set('t-more',s.more);set('t-app',s.app);set('t-web',s.web);set('t-play',s.play);set('t-priv',s.priv);set('t-terms',s.terms);set('t-legal',s.legal);
+document.getElementById('badge').src=s.badge;document.getElementById('gbadge').src=s.gbadge;
 </script>
 </body>
 </html>
